@@ -1,0 +1,64 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "group",
+    "role": "owner",
+    "name": "OpenIPC",
+    "email": "community@openipc.org",
+    "description": "OpenIPC is a community of 17 active maintainers, mostly in Europe, developing open-source firmware for IP cameras, DVRs and NVRs since 2019. We have no legal entity of our own: funds are received and spent publicly through our fiscal host, Open Source Collective (opencollective.com/openipc). OpenIPC is an Associate Member of the Linux Foundation.",
+    "webpageUrl": {
+      "url": "https://openipc.org",
+      "wellKnown": "https://openipc.org/.well-known/funding-manifest-urls"
+    }
+  },
+  "projects": [
+    {
+      "guid": "openipc",
+      "name": "OpenIPC",
+      "description": "Open firmware that replaces the closed, abandoned software shipped on IP cameras, DVRs and NVRs. OpenIPC runs on an estimated 300,000 devices built on chips from 14 vendors, most of which their manufacturers no longer update. The project is a complex of repositories: the Buildroot-based firmware (OpenIPC/firmware), maintained kernel trees (OpenIPC/linux), including new Linux 7.0 kernels released as \"neo\" firmware, one mainline-based bootloader for all chip families (OpenIPC/u-boot), and open replacements for the vendors' binary SDKs, one per chip vendor (openingenic, opensigmastar, openxiongmai, opennovatek, openfullhan, openaxera, opengoke, openhisilicon, plus the openvqe voice engine). Rebuilding vendor SDKs from source exposes large numbers of bugs that vendors never fix; we fix and document them, for example more than 1,500 in SigmaStar's modules alone. Companies building on OpenIPC include RunCam, Convoy Technologies, StackTop GmbH and CCDCAM.",
+      "webpageUrl": {
+        "url": "https://openipc.org",
+        "wellKnown": "https://openipc.org/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/OpenIPC"
+      },
+      "licenses": ["spdx:MIT", "spdx:GPL-2.0-only", "spdx:GPL-2.0-or-later"],
+      "tags": ["firmware", "embedded", "linux", "iot", "ip-camera", "security", "bootloader", "video", "hardware", "sdk"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "opencollective",
+        "type": "payment-provider",
+        "address": "https://opencollective.com/openipc",
+        "description": "Preferred channel. Our fiscal host, Open Source Collective, receives the funds and every expense is published on Open Collective."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "project-costs",
+        "status": "active",
+        "name": "Security and open SDK work",
+        "description": "Yearly support for the costs of the work rather than developer pay: 20% test hardware for our lab, 40% build/CI servers, fuzzing and emulation compute, and AI coding and review assistants, 40% a fund for paid human work, above all code review of the vendor-SDK replacements and security-critical code.",
+        "amount": 50000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": ["opencollective"]
+      },
+      {
+        "guid": "donation",
+        "status": "active",
+        "name": "Donation",
+        "description": "Any amount, one-time or recurring.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "monthly",
+        "channels": ["opencollective"]
+      }
+    ],
+    "history": []
+  }
+}
